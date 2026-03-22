@@ -1,0 +1,6 @@
+.readdata{padding: 40px;}
+.tablerow{width: 100%; border-collapse: collapse;}
+.myrow{height: 30px;}
+.myrow:nth-child(odd){background: lightgray;}
+.myrow:nth-child(even){background: rgb(226, 40, 40);}
+.mylink{margin: 0px 20px;}

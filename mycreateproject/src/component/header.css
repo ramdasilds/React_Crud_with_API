@@ -1,0 +1,19 @@
+*{margin: 0px; padding: 0px; box-sizing: border-box;}
+.header{padding: 45px; text-align: center; font-size: 4vw; background: rgb(129, 140, 220); color: white;}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: auto;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo span {
+    margin-left: 280px;
+  font-size: 50px;
+  font-weight: bold;
+}

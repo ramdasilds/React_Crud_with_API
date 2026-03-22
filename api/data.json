@@ -1,0 +1,93 @@
+{
+  "users": [
+    {
+      "name": "Ramdas ",
+      "city": "prayagraj",
+      "email": "ramdaspatel758@gmail.com",
+      "age": "26",
+      "id": "6903"
+    },
+    {
+      "id": "0909",
+      "name": "Baldev",
+      "city": "gujrat",
+      "email": "baldev@gmail.com",
+      "age": "29"
+    },
+    {
+      "id": "c6ca",
+      "name": "karan",
+      "city": "vile",
+      "email": "karan@gmail.com",
+      "age": "22"
+    },
+    {
+      "id": "845a",
+      "name": "suman",
+      "city": "kanpur",
+      "email": "sumank@gmail.com",
+      "age": "29"
+    },
+    {
+      "id": "057a",
+      "name": "Seema",
+      "city": "Bhanuari ",
+      "email": "seema9852651@gmail.com",
+      "age": "21"
+    },
+    {
+      "id": "283d",
+      "name": "mahesh ji",
+      "city": "Noida",
+      "email": "maheshji@gmail.com",
+      "age": "36"
+    },
+    {
+      "id": "c584",
+      "name": "akhilesh",
+      "city": "Allahabad",
+      "email": "akhilesh5486516@gmail.com",
+      "age": "24"
+    },
+    {
+      "id": "eef5",
+      "name": "Ashutosh",
+      "city": "Praya"
+    },
+    {
+      "id": "ca82",
+      "name": "Balavant",
+      "city": "Pratapgarh",
+      "email": "balavant2548651@gmail.com",
+      "age": "49"
+    },
+    {
+      "id": "b7bb",
+      "name": "omprakash",
+      "city": "Gauhniya",
+      "email": "op1454246@gmail.com",
+      "age": "19"
+    },
+    {
+      "name": "kajalRani",
+      "city": "pune",
+      "email": "kajalrani@gmail.com",
+      "age": "25",
+      "id": "6e26"
+    },
+    {
+      "name": "punimammm",
+      "city": "Agra",
+      "email": "punima@gmail.com",
+      "age": "26",
+      "id": "88c8"
+    },
+    {
+      "id": "4bfa",
+      "name": "anjali",
+      "city": "noida",
+      "email": "anjali@gmail.com",
+      "age": "26"
+    }
+  ]
+}
